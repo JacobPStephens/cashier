@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="plane">
+        <input type="text" class="usernameInput" placeholder="username" [(ngModel)]="username">
+        <input type="password" class="password1Input" placeholder="password" [(ngModel)]="password1">
+        <input type="password" class="password2Input" placeholder="retype password" [(ngModel)]="password2">
+        <label class="status" [style.color]="statusColor">{{ statusMsg }}</label>
+
+        <button class="signupButton" (click)="onSignupClicked()">signup</button>
+        <label class="loginText" (click)="onLoginClicked()">login page</label>
+
+
+    </div>
+</body>
+</html>
+
+

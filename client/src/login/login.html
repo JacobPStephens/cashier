@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="plane">
+        <input type="text" class="usernameInput" placeholder="username" [(ngModel)]="username">
+    </div>
+    <div class="plane2">
+        <input type="password" class="passwordInput" placeholder="password" [(ngModel)]="password">
+        <label class="status" [style.color]="statusColor">{{ statusMsg }}</label>
+        <button class="loginButton" (click)="onLoginClicked()"> login </button>
+        <label class="signupText" (click)="onSignupClicked()">signup page</label>
+    </div>
+</body>
+</html>
+
+
+<!-- <div class="plane">
+    <input 
+    type="text" 
+    class="usernameField"
+    />
+    <input
+    type="text"
+    class="passwordField"
+    />
+
+
+    <Button (click)=onClick()>Click me bruh</Button>
+
+    <img src={{imageUrl}}>
+
+</div>
+ -->
+

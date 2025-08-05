@@ -1,0 +1,57 @@
+html, body {
+    height: 100vh;
+    margin: 0;
+
+}
+
+.plane {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;    
+}
+
+.usernameInput {
+
+    background-color:#21BE4E;
+    margin-top: 5px;
+    width: 120px;
+}
+
+.password1Input {
+    background-color:#21C480;
+    margin-top: 5px;
+    width: 120px;
+}
+
+.password2Input {
+    background-color:#20C9B6;
+    margin-top: 5px;
+    width: 120px;
+
+}
+.status {
+    font-family: "monospace";
+    color: #4a1831;
+    margin-top: 5px;
+    font-size: 10px;
+    
+}
+.signupButton {
+    display: flex;
+    margin-top:5px;
+    margin-right:75px;
+
+}
+
+.loginText {
+    display: flex;
+    margin-top: 30px;
+    margin-right: 45px;
+    font-family: "monospace";
+    font-size: 14px;
+    text-decoration: underline;
+    color: blue;
+}
